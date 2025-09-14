@@ -1,0 +1,210 @@
+[{
+  "_id": {
+    "$oid": "68c5b078b0fcb09dad1dee75"
+  },
+  "inventory": {
+    "$oid": "68c45fbd6d4faa847cdbbfbe"
+  },
+  "quantity": 2,
+  "totalSales": 60000,
+  "dateTendered": {
+    "$date": "2025-04-15T17:57:12.365Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5b0e2b0fcb09dad1dee80"
+  },
+  "inventory": {
+    "$oid": "68c45fd96d4faa847cdbbfc4"
+  },
+  "quantity": 5,
+  "totalSales": 100000,
+  "dateTendered": {
+    "$date": "2025-02-13T17:58:58.470Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d66724d65e430fa749fb"
+  },
+  "inventory": {
+    "$oid": "68c45fbd6d4faa847cdbbfbe"
+  },
+  "quantity": 5,
+  "totalSales": 150000,
+  "dateTendered": {
+    "$date": "2025-01-13T20:39:03.517Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d68424d65e430fa74a18"
+  },
+  "inventory": {
+    "$oid": "68c45fbd6d4faa847cdbbfbe"
+  },
+  "quantity": 10,
+  "totalSales": 300000,
+  "dateTendered": {
+    "$date": "2025-09-13T20:39:32.333Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d6a524d65e430fa74a31"
+  },
+  "inventory": {
+    "$oid": "68c45fe46d4faa847cdbbfca"
+  },
+  "quantity": 9,
+  "totalSales": 540000,
+  "dateTendered": {
+    "$date": "2025-07-13T20:40:05.278Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d6cc24d65e430fa74a5d"
+  },
+  "inventory": {
+    "$oid": "68c45ff56d4faa847cdbbfd0"
+  },
+  "quantity": 5,
+  "totalSales": 100000,
+  "dateTendered": {
+    "$date": "2025-09-13T20:40:44.381Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d76a24d65e430fa74a82"
+  },
+  "inventory": {
+    "$oid": "68c45fe46d4faa847cdbbfca"
+  },
+  "quantity": 1,
+  "totalSales": 60000,
+  "dateTendered": {
+    "$date": "2025-09-13T20:43:22.516Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d7b024d65e430fa74a9d"
+  },
+  "inventory": {
+    "$oid": "68c45fbd6d4faa847cdbbfbe"
+  },
+  "quantity": 1,
+  "totalSales": 30000,
+  "dateTendered": {
+    "$date": "2025-03-13T20:44:32.684Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5d80024d65e430fa74ab8"
+  },
+  "inventory": {
+    "$oid": "68c45ff56d4faa847cdbbfd0"
+  },
+  "quantity": 3,
+  "totalSales": 60000,
+  "dateTendered": {
+    "$date": "2025-08-13T20:45:52.629Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5e65f380cc4e8c681c6d2"
+  },
+  "inventory": {
+    "$oid": "68c593793d067314c16dbd97"
+  },
+  "quantity": 1,
+  "totalSales": 20000,
+  "dateTendered": {
+    "$date": "2025-09-13T21:47:11.287Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c5ea55f72fb399459b11ce"
+  },
+  "inventory": {
+    "$oid": "68c593793d067314c16dbd97"
+  },
+  "quantity": 8,
+  "totalSales": 160000,
+  "dateTendered": {
+    "$date": "2025-05-13T22:04:05.960Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6521a0d91fe307bd7e4c1"
+  },
+  "inventory": {
+    "$oid": "68c651f40d91fe307bd7e4a1"
+  },
+  "quantity": 3,
+  "totalSales": 39000,
+  "dateTendered": {
+    "$date": "2025-09-14T05:26:50.025Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c652d10d91fe307bd7e4fd"
+  },
+  "inventory": {
+    "$oid": "68c45fd96d4faa847cdbbfc4"
+  },
+  "quantity": 2,
+  "totalSales": 40000,
+  "dateTendered": {
+    "$date": "2025-09-14T05:29:53.992Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c652e00d91fe307bd7e51b"
+  },
+  "inventory": {
+    "$oid": "68c651f40d91fe307bd7e4a1"
+  },
+  "quantity": 1,
+  "totalSales": 13000,
+  "dateTendered": {
+    "$date": "2025-09-14T05:30:08.712Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c6556633e3a0b3632c9fc2"
+  },
+  "inventory": {
+    "$oid": "68c45fd96d4faa847cdbbfc4"
+  },
+  "quantity": 2,
+  "totalSales": 40000,
+  "dateTendered": {
+    "$date": "2025-09-14T05:40:54.874Z"
+  },
+  "__v": 0
+}]

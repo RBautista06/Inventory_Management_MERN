@@ -1,0 +1,156 @@
+[
+  {
+    "inventory": {
+      "_id": "68c45ff56d4faa847cdbbfd0",
+      "item": {
+        "_id": "68c45ff56d4faa847cdbbfce",
+        "name": "Nintendo Switch OLED",
+        "price": 20000
+      },
+      "quantity": 6
+    },
+    "quantity": 1,
+    "totalSales": 20000,
+    "dateTendered": "2025-09-14T10:00:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45ff56d4faa847cdbbfd0",
+      "item": {
+        "_id": "68c45ff56d4faa847cdbbfce",
+        "name": "Nintendo Switch OLED",
+        "price": 20000
+      },
+      "quantity": 6
+    },
+    "quantity": 2,
+    "totalSales": 40000,
+    "dateTendered": "2025-09-14T11:00:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45ff56d4faa847cdbbfd0",
+      "item": {
+        "_id": "68c45ff56d4faa847cdbbfce",
+        "name": "Nintendo Switch OLED",
+        "price": 20000
+      },
+      "quantity": 6
+    },
+    "quantity": 3,
+    "totalSales": 60000,
+    "dateTendered": "2025-09-14T12:00:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fbd6d4faa847cdbbfbe",
+      "item": {
+        "_id": "68c45fbd6d4faa847cdbbfbc",
+        "name": "GeForce 4090",
+        "price": 30000
+      },
+      "quantity": 14
+    },
+    "quantity": 1,
+    "totalSales": 30000,
+    "dateTendered": "2025-09-14T10:15:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fbd6d4faa847cdbbfbe",
+      "item": {
+        "_id": "68c45fbd6d4faa847cdbbfbc",
+        "name": "GeForce 4090",
+        "price": 30000
+      },
+      "quantity": 14
+    },
+    "quantity": 2,
+    "totalSales": 60000,
+    "dateTendered": "2025-09-14T11:15:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fbd6d4faa847cdbbfbe",
+      "item": {
+        "_id": "68c45fbd6d4faa847cdbbfbc",
+        "name": "GeForce 4090",
+        "price": 30000
+      },
+      "quantity": 14
+    },
+    "quantity": 3,
+    "totalSales": 90000,
+    "dateTendered": "2025-09-14T12:15:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fe46d4faa847cdbbfca",
+      "item": {
+        "_id": "68c45fe46d4faa847cdbbfc8",
+        "name": "PlayStation 5",
+        "price": 60000
+      },
+      "quantity": 10
+    },
+    "quantity": 1,
+    "totalSales": 60000,
+    "dateTendered": "2025-09-14T10:30:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fe46d4faa847cdbbfca",
+      "item": {
+        "_id": "68c45fe46d4faa847cdbbfc8",
+        "name": "PlayStation 5",
+        "price": 60000
+      },
+      "quantity": 10
+    },
+    "quantity": 2,
+    "totalSales": 120000,
+    "dateTendered": "2025-09-14T11:30:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fe46d4faa847cdbbfca",
+      "item": {
+        "_id": "68c45fe46d4faa847cdbbfc8",
+        "name": "PlayStation 5",
+        "price": 60000
+      },
+      "quantity": 10
+    },
+    "quantity": 3,
+    "totalSales": 180000,
+    "dateTendered": "2025-09-14T12:30:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fd96d4faa847cdbbfc4",
+      "item": {
+        "_id": "68c45fd96d4faa847cdbbfc2",
+        "name": "Xbox Series S",
+        "price": 20000
+      },
+      "quantity": 28
+    },
+    "quantity": 1,
+    "totalSales": 20000,
+    "dateTendered": "2025-09-14T10:45:00.000Z"
+  },
+  {
+    "inventory": {
+      "_id": "68c45fd96d4faa847cdbbfc4",
+      "item": {
+        "_id": "68c45fd96d4faa847cdbbfc2",
+        "name": "Xbox Series S",
+        "price": 20000
+      },
+      "quantity": 28
+    },
+    "quantity": 2,
+    "totalSales": 40000,
+    "dateTendered": "2025-09-14T11:45:00.000Z"
+  }
+]

@@ -1,0 +1,66 @@
+[{
+  "_id": {
+    "$oid": "68c45fbd6d4faa847cdbbfbc"
+  },
+  "name": "GeForce 4090",
+  "price": 30000,
+  "createdAt": {
+    "$date": "2025-09-12T18:00:29.627Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45fd96d4faa847cdbbfc2"
+  },
+  "name": "Xbox Series S",
+  "price": 20000,
+  "createdAt": {
+    "$date": "2025-09-12T18:00:57.320Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45fe46d4faa847cdbbfc8"
+  },
+  "name": "PlayStation 5",
+  "price": 60000,
+  "createdAt": {
+    "$date": "2025-09-12T18:01:08.533Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c45ff56d4faa847cdbbfce"
+  },
+  "name": "Nintendo Switch OLED",
+  "price": 20000,
+  "createdAt": {
+    "$date": "2025-09-12T18:01:25.941Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c593793d067314c16dbd95"
+  },
+  "name": "GeForce 3090",
+  "price": 20000,
+  "createdAt": {
+    "$date": "2025-09-13T15:53:29.428Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "68c651f40d91fe307bd7e49f"
+  },
+  "name": "GeForce 2060",
+  "price": 13000,
+  "createdAt": {
+    "$date": "2025-09-14T05:26:12.259Z"
+  },
+  "__v": 0
+}]
